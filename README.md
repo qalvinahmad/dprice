@@ -11,7 +11,7 @@ Record what you pay for groceries and see your own inflation rate.
 
 | | | | |
 |---|---|---|---|
-| ![Home](assets/previews/preview-3.png) | ![List](assets/previews/preview-4.png) | ![Item history](assets/previews/preview-5.png) | ![Shopping list](assets/previews/preview-6.png) |
+| ![Home](assets/previews/preview-3.png) | ![List](assets/previews/preview-4.png) | ![Item history](assets/previews/preview-5.png) | ![Candlestick view](assets/previews/preview-6.png) |
 
 Screenshots show the web build with sample prices entered for the capture. The interface is in Indonesian.
 
@@ -19,7 +19,7 @@ Screenshots show the web build with sample prices entered for the capture. The i
 
 - Web landing page, sign up with a name and PIN, or continue as a guest
 - Category card stacks or a plain list
-- Price history per item with lowest, average, highest and a chart
+- Price history per item on a full-screen detail page with line and candlestick charts
 - Personal inflation for the items you choose, against 30 days ago
 - Target price and shopping list with an estimated total
 - Receipt scanning with on-device text recognition (Android and iOS)
